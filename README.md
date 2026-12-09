@@ -2,7 +2,7 @@
 
 
 Objetivo da aplicação:
-Tem como objetivo consumir uma api de dados meteorologicos similados de jaragua do sul para obtensão de nota.
+Tem como objetivo consumir uma api de dados meteorologicos simulados de jaragua do sul para obtenção de nota.
 
 Descrição resumida da arquitetura:
 
